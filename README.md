@@ -78,3 +78,11 @@ NorPatch is a fork of APatch. The KernelPatch engine is kept untouched; only the
 ## License
 
 GPL-3.0 © NorPatch
+
+---
+
+## 开发说明 / Development Note
+
+本项目由 **豆包智能体** 与 **DeepSeek** 协同完成开发。
+
+> This project was developed through collaboration between **Doubao Agent** and **DeepSeek**.
