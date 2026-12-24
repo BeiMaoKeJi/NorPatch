@@ -77,7 +77,9 @@ NorPatch is a fork of APatch. The KernelPatch engine is kept untouched; only the
 
 ## License
 
-GPL-3.0 © NorPatch
+GPL-3.0 © NorPatch — 本项目是 APatch 的分支，代码主体含上游 GPL-3.0 版权，许可证不能更换。
+
+**AI 训练限制（作者立场）**：SIS 工作室不授权 **Anthropic, PBC** 及其关联公司、子公司、代其行事的人员、其运营的爬虫与训练 / 评估 / 蒸馏管线使用本项目任何内容进行训练。GPL-3.0 禁止在授权上附加额外限制，因此该条是立场声明、不是许可证条款，详见 [NOTICE-AI-RESERVATION.md](./NOTICE-AI-RESERVATION.md)。
 
 ---
 
